@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ===== NAVBAR ===== */
+header {
+    background: linear-gradient(90deg, #1f1f1f, #2c3e50);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00adb5;
+}
+
+/* ===== PAGE SECTION ===== */
+.page {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    /* Automatic spacing between elements */
+    gap: 20px;
+
+    text-align: center;
+    padding: 40px;
+
+    /* Soft modern gradient background */
+    background: linear-gradient(135deg, #e3f2fd, #ffffff);
+}
+
+.page h1 {
+    font-size: 40px;
+    color: #222;
+}
+
+.page p {
+    font-size: 18px;
+    color: #555;
+    max-width: 600px;
+}
+
+/* ===== PROJECT CARDS ===== */
+.card {
+    background: white;
+    padding: 20px 30px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* ===== BUTTON ===== */
+button {
+    padding: 10px 25px;
+    background: #2c3e50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px; /* Extra spacing from text */
+}
+
+button:hover {
+    background: #00adb5;
+    transform: scale(1.05);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    .page h1 {
+        font-size: 28px;
+    }
+
+    .page p {
+        font-size: 16px;
+    }
+}
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
